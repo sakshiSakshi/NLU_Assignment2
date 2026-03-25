@@ -7,20 +7,20 @@
 The Word embeddings code aims to:
 
 Collect text data from IIT Jodhpur's official web pages, academic regulations, faculty profiles, and research papers.
--Preprocess the text by cleaning, tokenizing, removing stopwords, and filtering rare words.
--Train two Word2Vec models – CBOW and Skip-gram – with negative sampling, exploring different hyperparameters.
--Evaluate the embeddings using nearest neighbor queries, analogy solving, and visualizations (PCA / t‑SNE).
-**_All code is written in Python_** and packaged as a Jupyter notebook for easy experimentation.
--The code requires the following Python libraries:
-numpy
-matplotlib
-scikit-learn
-PyPDF2
-beautifulsoup4
-wordcloud
-nltk (optional – a fallback list of stopwords is provided if not installed)
+- Preprocess the text by cleaning, tokenizing, removing stopwords, and filtering rare words.
+- Train two Word2Vec models – CBOW and Skip-gram – with negative sampling, exploring different hyperparameters.
+- Evaluate the embeddings using nearest neighbor queries, analogy solving, and visualizations (PCA / t‑SNE).
+**_All code is written in Python_** and packaged as a colab notebook for easy experimentation.
+- The code requires the following Python libraries:
+- numpy
+- matplotlib
+- scikit-learn
+- PyPDF2
+- beautifulsoup4
+- wordcloud
+- nltk (optional – a fallback list of stopwords is provided if not installed)
 
-You can install all dependencies with:
+**You can install all dependencies with:**
 pip install numpy matplotlib scikit-learn PyPDF2 beautifulsoup4 wordcloud nltk
 
 # Dataset Preparation (Word Enmbeddings)
@@ -37,7 +37,7 @@ _Note:_ The code includes fallback stopwords in case NLTK is not installed. If y
 - Faculty profiles
 - Course syllabus
 - Announcements & newsletters
-
+**Corpus is built inside the code optionally we can also download the corpus from the code and load it externally.**
 # Results:
 The notebook outputs:
 Dataset statistics (number of tokens, vocabulary size).
@@ -56,10 +56,10 @@ It is a classic example of text generation at the character level, suitable for 
 # Requirements
 The code is written in Python and requires the following libraries:
 numpy
-tensorflow (or keras standalone)
+pytorch
 matplotlib (optional, for plotting loss curves)
 You can install them with:
-pip install numpy tensorflow matplotlib
+pip install numpy matplotlib
 or use pip install -r requirements.txt
 
 Make sure to load the TrainingNames data first.
