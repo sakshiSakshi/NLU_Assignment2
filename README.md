@@ -46,7 +46,7 @@ Nearest neighbour tables for selected words.
 Analogy results for both CBOW and Skip‑gram.
 PCA and t‑SNE plots (displayed inline).
 # Acknowledgements
-The corpus was collected from publicly available IIT Jodhpur web pages and documents for educational purposes. The Word2Vec implementation follows the original papers by Mikolov et al.
+The corpus was collected from publicly available IIT Jodhpur web pages and documents for educational purposes. The Word2Vec implementation
 _For any questions or issues, please open an issue on GitHub_
 
 # Problem 2: file 2 : Character-Level Name Generation
@@ -62,11 +62,11 @@ You can install them with:
 pip install numpy matplotlib
 or use pip install -r requirements.txt
 
-Make sure to load the TrainingNames data first.
+**Make sure to load the TrainingNames data first.**
 
-#Expected Outputs
+# Expected Outputs
 During training, you will see:
 Loss values per epoch.
 Example generated names after each epoch (if validation set is used).
-After training, the model will produce names like: sakshi, vidushi etc. some names will be meaningful
+After training, the model will produce names like: sakshi, vidushi etc. some names will be meaningful.
 
