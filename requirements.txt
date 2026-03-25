@@ -1,0 +1,12 @@
+numpy
+matplotlib
+nltk
+scikit-learn
+torch
+wordcloud
+beautifulsoup4
+PyPDF2
+pandas
+seaborn
+gensim
+jupyter
