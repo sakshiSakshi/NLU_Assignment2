@@ -7,11 +7,11 @@
 The Word embeddings code aims to:
 
 Collect text data from IIT Jodhpur's official web pages, academic regulations, faculty profiles, and research papers.
-Preprocess the text by cleaning, tokenizing, removing stopwords, and filtering rare words.
-Train two Word2Vec models – CBOW and Skip-gram – with negative sampling, exploring different hyperparameters.
-Evaluate the embeddings using nearest neighbor queries, analogy solving, and visualizations (PCA / t‑SNE).
-_All code is written in Python_ and packaged as a Jupyter notebook for easy experimentation.
-The code requires the following Python libraries:
+-Preprocess the text by cleaning, tokenizing, removing stopwords, and filtering rare words.
+-Train two Word2Vec models – CBOW and Skip-gram – with negative sampling, exploring different hyperparameters.
+-Evaluate the embeddings using nearest neighbor queries, analogy solving, and visualizations (PCA / t‑SNE).
+**_All code is written in Python_** and packaged as a Jupyter notebook for easy experimentation.
+-The code requires the following Python libraries:
 numpy
 matplotlib
 scikit-learn
@@ -42,7 +42,7 @@ _Note:_ The code includes fallback stopwords in case NLTK is not installed. If y
 The notebook outputs:
 Dataset statistics (number of tokens, vocabulary size).
 Training losses for each epoch.
-Nearest neighbor tables for selected words.
+Nearest neighbour tables for selected words.
 Analogy results for both CBOW and Skip‑gram.
 PCA and t‑SNE plots (displayed inline).
 # Acknowledgements
